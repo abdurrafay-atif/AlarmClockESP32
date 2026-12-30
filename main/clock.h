@@ -46,6 +46,7 @@ void alarm_init(time_clock_t *clock);
 void update_sec(time_clock_t *clock);   // ALWAYS RUNNING
 void update_min(time_clock_t *clock);   // manual
 void update_hr(time_clock_t *clock);    // manual
+bool clock_alarm_match(alarm_t *clock); // for buzzer
 
 // converting 24 hr to 12 hr & vice-versa
 uint8_t convert_24to12(uint8_t hr);

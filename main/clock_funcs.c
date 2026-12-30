@@ -15,7 +15,7 @@ void alarm_init(alarm_t *alarm)
     alarm->display_alarm = false;
 }
 
-void update_sec(alarm_t *clock)
+void update_sec(time_clock_t *clock)
 { 
     clock->sec++;
     if(clock->sec > SEC_MAX)
@@ -36,7 +36,7 @@ void update_sec(alarm_t *clock)
 
 // updates min but does not update hr if exceeds 59 (goes back to 0)
 // this is when user is manually updating
-void update_min(alarm_clock_t *alarm)
+void update_min(alarm_t *alarm)
 {
     if(alarm->display_alarm)
     {
@@ -49,7 +49,7 @@ void update_min(alarm_clock_t *alarm)
 }
 
 // same idea as above but with hours (24)
-void update_hr(time_clock_t *alarm)
+void update_hr(alarm_t *alarm)
 {
     if(alarm->display_alarm)
     {
@@ -61,15 +61,17 @@ void update_hr(time_clock_t *alarm)
     }
 }
 
+// returns true if alarm & clock have same time
+bool clock_alarm_match(alarm_t clock)
+{
+    return clock.clock.hr == clock.alarm.hr && clock.clock.min == clock.alarm.min;
+}
+
 // special case: 0 & 12, should be converted to 12
 // otherwise it's just hr % 12
 uint8_t convert_24to12(uint8_t hr)
 {
-    if(hr == 0 || hr == 12)
-    {
-        return 12;
-    }
-    return hr % 12;
+    return hr == 0 || hr == 12 ? 12 : hr % 12;
 }
 
 bool in_pm(uint8_t hr)

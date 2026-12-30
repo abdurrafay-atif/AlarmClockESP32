@@ -10,9 +10,11 @@
 #define CLOCK_PRIORITY    20
 #define DISPLAY_PRIORITY  15
 #define BUTTON_PRIORITY   10
+#define BUZZER_PRIORITY   30
 
 extern TaskHandle_t clock_task_handle;
 extern TaskHandle_t button_task_handle;
 extern TaskHandle_t display_task_handle;
+extern TaskHandle_t buzzer_task_handle = NULL;
 
 #endif

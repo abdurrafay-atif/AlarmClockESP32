@@ -1,11 +1,10 @@
-An ESP32 program which simulates an alarm clock. I have written most of the code, besides the part involving the buzzer. It is an alarm clock which includes a built-in clock & an alarm; the user can set both via push buttons
+An ESP32 program which simulates an alarm clock on a 4-digit Seven-Segment Display.
 
-The push buttons work as follows:
-* HOURS --> Increases by 1 (wrap-around)
-* MINUTES --> Increases by 1 (wrap-around)
-* SECONDS --> Resets to 0 (only works when in clock display)
-* MODE --> Switch between 24 & 12 hour displays
-* SWITCH_DISPLAY --> Switches between the clock & alarm setting (need to switch to change specified)
+Hardware Needed:
+* MAX7219 
+* 4-Digit Seven-Segment Display (5641AS-1) => Pins 13, 14, 15 for SPI Communication
+* 5 Push-Buttons => Pins 16, 17, 5, 18, 19 for HR, MIN, SEC, MODE, SWITCH_DISPLAY
+* LED => Pin 21 (Meridiem, for 12-Hour Clock)
+* Piezo Buzzer => Pin 3
 
-I am planning to include buzzer functionality where when clock = alarm then the buzzer goes off (until not equal)
-I will make this more clear once I am done with this project
+I will specify how MAX7219 & SevSegs are mapped later.
