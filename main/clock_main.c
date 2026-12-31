@@ -1,10 +1,9 @@
-#include <stdio.h>
 #include "buttons.h"
 #include "alarm.h"
 #include "max7219.h"
 
-#define MERIDIEM_LED  21
-#define BUZZER_PIN    3
+#define MERIDIEM_LED  18
+#define BUZZER_PIN    5
 
 alarm_t alarm;  // from alarm.h
 
@@ -36,7 +35,8 @@ void display_task(void *arg)
     while(1)
     {
         update_display(&alarm);
-        // do not use if on alarm display
+        display_leds();
+        // do not use meridiem led if on alarm display
         gpio_set_level(alarm.display_alarm ? 0 : in_pm(alarm.display_alarm ? alarm.clock.hr : alarm.alarm.hr));
         vTaskDelay(1000 / portTICK_RATE_MS);
     }
@@ -53,6 +53,16 @@ void buzzer_task(void *arg)
 
 void app_main(void)
 { 
+    // init
+    init_spi();
+    init_max7219();
+    clear_leds();
+    display_leds();
+    alarm_init(&alarm);
+    update_display(alarm);
+    display_leds();
+    set_all_interrupt_buttons();
+    // designate tasks
     xTaskCreate(clock_task, "Clock_Task", STACK_SIZE, NULL, CLOCK_PRIORITY, &clock_task_handle);
     xTaskCreate(button_task, "Button_Task", STACK_SIZE, NULL, BUTTON_PRIORITY, &button_task_handle);
     xTaskCreate(display_task, "Clock_Task", STACK_SIZE, NULL, DISPLAY_PRIORITY, &display_task_handle);

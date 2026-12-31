@@ -2,7 +2,7 @@
 
 void clock_init(time_clock_t *clock)
 {
-    clock->hr = HR_INIT;
+    clock->hr = 0;
     clock->min = 0;
     clock->sec = 0;
 }
@@ -15,22 +15,31 @@ void alarm_init(alarm_t *alarm)
     alarm->display_alarm = false;
 }
 
-void update_sec(time_clock_t *clock)
+void update_sec_auto(time_clock_t *clock)
 { 
     clock->sec++;
-    if(clock->sec > SEC_MAX)
+    if(clock->sec >= SEC_MAX)
     {
         clock->sec = 0;
         clock->min++;
     }
-    if(clock->min > MIN_MAX)
+    if(clock->min >= MIN_MAX)
     {
         clock->min = 0;
         clock->hr++;
     }
-    if(clock->hr > HR_MAX_24)
+    if(clock->hr >= HR_MAX_24)
     {
         clock->hr = 0;
+    }
+}
+
+// update sec to be 0 (manual button press), only when user is on clock display
+void update_sec(alarm_t *alarm)
+{
+    if(!alarm->display_alarm)
+    {
+        alarm->clock.sec = 0;
     }
 }
 
@@ -40,11 +49,11 @@ void update_min(alarm_t *alarm)
 {
     if(alarm->display_alarm)
     {
-        alarm->alarm.min = (alarm->alarm.min + 1) % 60;
+        alarm->alarm.min = (alarm->alarm.min + 1) % MIN_MAX + 1;
     }
     else
     {
-        alarm->clock.min = (alarm->clock.min + 1) % 60;
+        alarm->clock.min = (alarm->clock.min + 1) % MIN_MAX;
     }
 }
 
@@ -53,30 +62,30 @@ void update_hr(alarm_t *alarm)
 {
     if(alarm->display_alarm)
     {
-        alarm->alarm.hr = (alarm->alarm.hr + 1) % 24;
+        alarm->alarm.hr = (alarm->alarm.hr + 1) % HR_MAX_24;
     }
     else
     {
-        alarm->clock.hr = (alarm->clock.hr + 1) % 24;
+        alarm->clock.hr = (alarm->clock.hr + 1) % HR_MAX_24;
     }
 }
 
 // returns true if alarm & clock have same time
-bool clock_alarm_match(alarm_t clock)
+bool clock_alarm_match(alarm_t alarm)
 {
-    return clock.clock.hr == clock.alarm.hr && clock.clock.min == clock.alarm.min;
+    return alarm.clock.hr == alarmalarm.hr && alarm.clock.min == alarm.alarm.min;
 }
 
 // special case: 0 & 12, should be converted to 12
 // otherwise it's just hr % 12
 uint8_t convert_24to12(uint8_t hr)
 {
-    return hr == 0 || hr == 12 ? 12 : hr % 12;
+    return (hr == 0 || hr == HR_MAX_12) ? HR_MAX_12 : hr % HR_MAX_12;
 }
 
 bool in_pm(uint8_t hr)
 {
-    return hr >= 12;
+    return hr >= HR_MAX_12;
 }
 
 void convert_clock_to_digits(alarm_t alarm, clock_digits_t *digits)

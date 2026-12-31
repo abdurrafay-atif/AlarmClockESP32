@@ -9,20 +9,22 @@
 #include "sdkconfig.h"
 #include "clock.h"
 
-#define HR_BUTTON                 16
-#define MIN_BUTTON                17
-#define SEC_BUTTON                5
-#define MODE_BUTTON               18    // 24 or 12
-#define SWITCH_DISPLAY_BUTTON     19    // display clock or alarm
+#define SWITCH_BUTTON                 19    // switches button functionality
+#define FUNCTION_BUTTON               21    // see ENUM below
+#define NUM_FUNCTIONS                 6
 
 #define DEBOUNCE_DELAY_US 200000ULL     // debounce delay in microseconds (200 ms)
 
-// interrupt service routine for each button
-void IRAM_ATTR hr_button_isr(void *arg);
-void IRAM_ATTR min_button_isr(void *arg);
-void IRAM_ATTR sec_button_isr(void *arg);
-void IRAM_ATTR display_24_button_isr(void *arg);
-void IRAM_ATTR switch_display_button_isr(void *arg);
+typedef enum
+{
+    NOTHING, 
+    MOD_HR, 
+    MOD_MIN,
+    MOD_SEC, 
+    MOD_MODE,   // 24 or 12
+    MOD_DISPLAY // clock or alarm
+}
+button_function_t;
 
 void set_interrupt_button(uint8_t btn);
 void set_all_interrupt_buttons();

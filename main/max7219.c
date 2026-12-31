@@ -63,7 +63,7 @@ void send_data(uint8_t addr, uint8_t data)
 }
 
 // sends info 
-void display_alarm() 
+void display_leds() 
 {
     for(uint8_t i = 1; i < NUM_LEDS + 1; i++)
     {
@@ -72,7 +72,7 @@ void display_alarm()
 }
 
 // resets all LEDs
-void clear_alarm()
+void clear_leds()
 {
     for(uint8_t i = 0; i < NUM_LEDS; i++)
     {
@@ -103,7 +103,7 @@ uint8_t convert_num_to_sevseg(uint8_t num)
 void update_display(alarm_t alarm)
 {
     clock_digits_t digits;
-    convert_clock_to_digits(&alarm, &digits);
+    convert_clock_to_digits(alarm, &digits);
     sevsegs[0] = convert_num_to_sevseg(digits.hr_msb);
     sevsegs[1] = convert_num_to_sevseg(digits.hr_lsb);
     sevsegs[2] = convert_num_to_sevseg(digits.min_msb);

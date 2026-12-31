@@ -4,11 +4,10 @@
 #include <stdint.h>
 #include <stdbool.h>
 
-#define HR_INIT   12
-
-#define SEC_MAX     59
-#define MIN_MAX     59
-#define HR_MAX_24   23
+#define SEC_MAX     60
+#define MIN_MAX     60
+#define HR_MAX_24   24
+#define HR_MAX_12   12
 
 typedef struct 
 {
@@ -40,13 +39,14 @@ clock_digits_t;
 
 // init
 void clock_init(time_clock_t *clock);
-void alarm_init(time_clock_t *clock);
+void alarm_init(alarm_t *alarm);
 
 // updating
-void update_sec(time_clock_t *clock);   // ALWAYS RUNNING
-void update_min(time_clock_t *clock);   // manual
-void update_hr(time_clock_t *clock);    // manual
-bool clock_alarm_match(alarm_t *clock); // for buzzer
+void update_sec_auto(time_clock_t *clock);    // ALWAYS RUNNING, only for clock
+void update_sec(alarm_t *alarm);              // manual
+void update_min(alarm_t *clock);              // manual
+void update_hr(alarm_t *alarm);               // manual
+bool clock_alarm_match(alarm_t *alarm);       // for buzzer
 
 // converting 24 hr to 12 hr & vice-versa
 uint8_t convert_24to12(uint8_t hr);

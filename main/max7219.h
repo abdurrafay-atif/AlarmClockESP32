@@ -24,9 +24,9 @@ extern uint8_t sevsegs[NUM_LEDS];
 void init_spi();
 void init_max7219();
 void send_data(uint8_t addr, uint8_t data);
-void display_grid();
-void clear_grid();
-void update_grid(game_t *game);  // runs after a move is made
+void display_leds();
+void clear_leds();
+void update_display(alarm_t alarm);  // runs every second
 
 // software functions
 uint8_t convert_num_to_sevseg(uint8_t num);
