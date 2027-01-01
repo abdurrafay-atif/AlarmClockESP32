@@ -8,3 +8,9 @@ Hardware Needed:
 * Piezo Buzzer => Pin 3
 
 I will specify how MAX7219 & SevSegs are mapped later.
+
+To-Do:
+* Figure out wiring for MAX7219 onto 4-digit Seven-Segment (fsr it was bugging out on 8x8)
+* Figure out piezo buzzer function
+* Setup the board
+* Debug functionality

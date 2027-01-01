@@ -107,5 +107,5 @@ void update_display(alarm_t alarm)
     sevsegs[0] = convert_num_to_sevseg(digits.hr_msb);
     sevsegs[1] = convert_num_to_sevseg(digits.hr_lsb);
     sevsegs[2] = convert_num_to_sevseg(digits.min_msb);
-    sevsegs[3] = convert_num_to_sevseg(digits.min_msb);
+    sevsegs[3] = convert_num_to_sevseg(digits.min_lsb);
 }
