@@ -1,0 +1,622 @@
+Command: /Users/abdurrafayatif/.espressif/tools/python/v6.1.1/venv/bin/python /Users/abdurrafayatif/.espressif/v6.1.1/esp-idf/tools/idf_monitor.py -p /dev/cu.usbserial-0001 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /Users/abdurrafayatif/Downloads/Embedded/ESP32/AlarmClockESP32/build/AlarmClockESP32.elf /Users/abdurrafayatif/Downloads/Embedded/ESP32/AlarmClockESP32/build/bootloader/bootloader.elf -m '/Users/abdurrafayatif/.espressif/tools/python/v6.1.1/venv/bin/python' '/Users/abdurrafayatif/.espressif/v6.1.1/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x12 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6100
+load:0x40078000,len:15776
+ho 0 tail 12 room 4
+load:0x40080400,len:3944
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Jan  1 2027 09:05:19[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (30) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (34) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0acb4h ( 44212) map[0m
+[0;32mI (93) esp_image: segment 1: paddr=0001acdc vaddr=3ffb0000 size=02d60h ( 11616) load[0m
+[0;32mI (98) esp_image: segment 2: paddr=0001da44 vaddr=40080000 size=025d4h (  9684) load[0m
+[0;32mI (102) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=11328h ( 70440) map[0m
+[0;32mI (130) esp_image: segment 4: paddr=00031350 vaddr=400825d4 size=0b4b0h ( 46256) load[0m
+[0;32mI (149) esp_image: segment 5: paddr=0003c808 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (156) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (162) cpu_start: Multicore app[0m
+[0;32mI (170) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (171) cpu_start: Pro cpu start user code[0m
+[0;32mI (171) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (173) app_init: Application information:[0m
+[0;32mI (176) app_init: Project name:     AlarmClockESP32[0m
+[0;32mI (181) app_init: App version:      ef92c74-dirty[0m
+[0;32mI (185) app_init: Compile time:     Jan  1 2027 10:12:58[0m
+[0;32mI (190) app_init: ELF file SHA256:  eea093f71...[0m
+[0;32mI (195) app_init: ESP-IDF:          v6.1.1[0m
+[0;32mI (199) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (202) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (206) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (211) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (217) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (222) heap_init: At 3FFB3850 len 0002C7B0 (177 KiB): DRAM[0m
+[0;32mI (227) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (232) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (238) heap_init: At 4008DA84 len 0001257C (73 KiB): IRAM[0m
+[0;32mI (245) spi_flash: detected chip: generic[0m
+[0;32mI (247) spi_flash: flash io: dio[0m
+[0;33mW (250) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (263) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) CLOCK: HR: 0, MIN: 0, SEC: 1[0m
+[0;32mI (1263) CLOCK: HR: 0, MIN: 0, SEC: 2[0m
+[0;32mI (2263) CLOCK: HR: 0, MIN: 0, SEC: 3[0m
+[0;32mI (3263) CLOCK: HR: 0, MIN: 0, SEC: 4[0m
+Button pressed 1 times.
+[0;32mI (4263) CLOCK: HR: 0, MIN: 0, SEC: 5[0m
+Button pressed 1 times.
+[0;32mI (5263) CLOCK: HR: 1, MIN: 0, SEC: 6[0m
+Button pressed 1 times.
+[0;32mI (6263) CLOCK: HR: 2, MIN: 0, SEC: 7[0m
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (7263) CLOCK: HR: 4, MIN: 0, SEC: 8[0m
+Button pressed 1 times.
+[0;32mI (8263) CLOCK: HR: 5, MIN: 0, SEC: 9[0m
+Button pressed 1 times.
+[0;32mI (9263) CLOCK: HR: 6, MIN: 0, SEC: 10[0m
+Button pressed 1 times.
+[0;32mI (10263) CLOCK: HR: 7, MIN: 0, SEC: 11[0m
+Button pressed 1 times.
+[0;32mI (11263) CLOCK: HR: 8, MIN: 0, SEC: 12[0m
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (12263) CLOCK: HR: 10, MIN: 0, SEC: 13[0m
+[0;32mI (13263) CLOCK: HR: 10, MIN: 0, SEC: 14[0m
+Button pressed 1 times.
+[0;32mI (14263) CLOCK: HR: 11, MIN: 0, SEC: 15[0m
+Button pressed 1 times.
+[0;32mI (15263) CLOCK: HR: 12, MIN: 0, SEC: 16[0m
+[0;32mI (16263) CLOCK: HR: 12, MIN: 0, SEC: 17[0m
+[0;32mI (17263) CLOCK: HR: 12, MIN: 0, SEC: 18[0m
+[0;32mI (18263) CLOCK: HR: 12, MIN: 0, SEC: 19[0m
+[0;32mI (19263) CLOCK: HR: 12, MIN: 0, SEC: 20[0m
+[0;32mI (20263) CLOCK: HR: 12, MIN: 0, SEC: 21[0m
+Button pressed 1 times.
+[0;32mI (21263) CLOCK: HR: 13, MIN: 0, SEC: 22[0m
+Button pressed 1 times.
+[0;32mI (22263) CLOCK: HR: 14, MIN: 0, SEC: 23[0m
+Button pressed 1 times.
+[0;32mI (23263) CLOCK: HR: 15, MIN: 0, SEC: 24[0m
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (24263) CLOCK: HR: 17, MIN: 0, SEC: 25[0m
+[0;32mI (25263) CLOCK: HR: 17, MIN: 0, SEC: 26[0m
+Button pressed 1 times.
+[0;32mI (26263) CLOCK: HR: 18, MIN: 0, SEC: 27[0m
+Button pressed 1 times.
+[0;32mI (27263) CLOCK: HR: 19, MIN: 0, SEC: 28[0m
+Button pressed 1 times.
+[0;32mI (28263) CLOCK: HR: 20, MIN: 0, SEC: 29[0m
+Button pressed 1 times.
+[0;32mI (29263) CLOCK: HR: 21, MIN: 0, SEC: 30[0m
+Button pressed 1 times.
+[0;32mI (30263) CLOCK: HR: 22, MIN: 0, SEC: 31[0m
+Button pressed 1 times.
+[0;32mI (31263) CLOCK: HR: 23, MIN: 0, SEC: 32[0m
+Button pressed 1 times.
+[0;32mI (32263) CLOCK: HR: 0, MIN: 0, SEC: 33[0m
+[0;32mI (33263) CLOCK: HR: 0, MIN: 0, SEC: 34[0m
+[0;32mI (34263) CLOCK: HR: 0, MIN: 0, SEC: 35[0m
+[0;32mI (35263) CLOCK: HR: 0, MIN: 0, SEC: 36[0m
+[0;32mI (36263) CLOCK: HR: 0, MIN: 0, SEC: 37[0m
+[0;32mI (37263) CLOCK: HR: 0, MIN: 0, SEC: 38[0m
+Button pressed 2 times.
+[0;32mI (38263) CLOCK: HR: 0, MIN: 0, SEC: 39[0m
+Button pressed 2 times.
+[0;32mI (39263) CLOCK: HR: 0, MIN: 1, SEC: 40[0m
+Button pressed 2 times.
+[0;32mI (40263) CLOCK: HR: 0, MIN: 2, SEC: 41[0m
+[0;32mI (41263) CLOCK: HR: 0, MIN: 2, SEC: 42[0m
+[0;32mI (42263) CLOCK: HR: 0, MIN: 2, SEC: 43[0m
+Button pressed 3 times.
+Button pressed 4 times.
+[0;32mI (43263) CLOCK: HR: 0, MIN: 2, SEC: 44[0m
+Button pressed 5 times.
+[0;32mI (44263) CLOCK: HR: 0, MIN: 2, SEC: 45[0m
+Button pressed 0 times.
+[0;32mI (45263) CLOCK: HR: 0, MIN: 2, SEC: 46[0m
+[0;32mI (46263) CLOCK: HR: 0, MIN: 2, SEC: 47[0m
+Button pressed 1 times.
+[0;32mI (47263) CLOCK: HR: 0, MIN: 2, SEC: 48[0m
+[0;32mI (48263) CLOCK: HR: 0, MIN: 2, SEC: 49[0m
+Button pressed 1 times.
+[0;32mI (49263) CLOCK: HR: 1, MIN: 2, SEC: 50[0m
+[0;32mI (50263) CLOCK: HR: 1, MIN: 2, SEC: 51[0m
+[0;32mI (51263) CLOCK: HR: 1, MIN: 2, SEC: 52[0m
+[0;32mI (52263) CLOCK: HR: 1, MIN: 2, SEC: 53[0m
+Button pressed 2 times.
+[0;32mI (53263) CLOCK: HR: 1, MIN: 2, SEC: 54[0m
+[0;32mI (54263) CLOCK: HR: 1, MIN: 2, SEC: 55[0m
+Button pressed 2 times.
+[0;32mI (55263) CLOCK: HR: 1, MIN: 3, SEC: 56[0m
+Button pressed 2 times.
+Button pressed 2 times.
+[0;32mI (56263) CLOCK: HR: 1, MIN: 5, SEC: 57[0m
+Button pressed 2 times.
+Button pressed 2 times.
+[0;32mI (57263) CLOCK: HR: 1, MIN: 7, SEC: 58[0m
+Button pressed 2 times.
+[0;32mI (58263) CLOCK: HR: 1, MIN: 8, SEC: 59[0m
+Button pressed 2 times.
+[0;32mI (59263) CLOCK: HR: 1, MIN: 10, SEC: 0[0m
+Button pressed 2 times.
+[0;32mI (60263) CLOCK: HR: 1, MIN: 11, SEC: 1[0m
+Button pressed 2 times.
+[0;32mI (61263) CLOCK: HR: 1, MIN: 12, SEC: 2[0m
+[0;32mI (62263) CLOCK: HR: 1, MIN: 12, SEC: 3[0m
+Button pressed 2 times.
+[0;32mI (63263) CLOCK: HR: 1, MIN: 13, SEC: 4[0m
+[0;32mI (64263) CLOCK: HR: 1, MIN: 13, SEC: 5[0m
+Button pressed 3 times.
+[0;32mI (65263) CLOCK: HR: 1, MIN: 13, SEC: 6[0m
+[0;32mI (66263) CLOCK: HR: 1, MIN: 13, SEC: 7[0m
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (67263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (68263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (69263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (70263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (71263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (72263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (73263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (74263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (75263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (76263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (77263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (78263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (79263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (80263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (81263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (82263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (83263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (84263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (85263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (86263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (87263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (88263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (89263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+Button pressed 3 times.
+Button pressed 3 times.
+Button pressed 3 times.
+[0;32mI (90263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+[0;32mI (91263) CLOCK: HR: 1, MIN: 13, SEC: 2[0m
+[0;32mI (92263) CLOCK: HR: 1, MIN: 13, SEC: 3[0m
+[0;32mI (93263) CLOCK: HR: 1, MIN: 13, SEC: 4[0m
+[0;32mI (94263) CLOCK: HR: 1, MIN: 13, SEC: 5[0m
+Button pressed 3 times.
+[0;32mI (95263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+[0;32mI (96263) CLOCK: HR: 1, MIN: 13, SEC: 2[0m
+[0;32mI (97263) CLOCK: HR: 1, MIN: 13, SEC: 3[0m
+[0;32mI (98263) CLOCK: HR: 1, MIN: 13, SEC: 4[0m
+[0;32mI (99263) CLOCK: HR: 1, MIN: 13, SEC: 5[0m
+[0;32mI (100263) CLOCK: HR: 1, MIN: 13, SEC: 6[0m
+[0;32mI (101263) CLOCK: HR: 1, MIN: 13, SEC: 7[0m
+Button pressed 3 times.
+[0;32mI (102263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+[0;32mI (103263) CLOCK: HR: 1, MIN: 13, SEC: 2[0m
+[0;32mI (104263) CLOCK: HR: 1, MIN: 13, SEC: 3[0m
+[0;32mI (105263) CLOCK: HR: 1, MIN: 13, SEC: 4[0m
+Button pressed 3 times.
+[0;32mI (106263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+[0;32mI (107263) CLOCK: HR: 1, MIN: 13, SEC: 2[0m
+[0;32mI (108263) CLOCK: HR: 1, MIN: 13, SEC: 3[0m
+[0;32mI (109263) CLOCK: HR: 1, MIN: 13, SEC: 4[0m
+[0;32mI (110263) CLOCK: HR: 1, MIN: 13, SEC: 5[0m
+Button pressed 3 times.
+[0;32mI (111263) CLOCK: HR: 1, MIN: 13, SEC: 1[0m
+[0;32mI (112263) CLOCK: HR: 1, MIN: 13, SEC: 2[0m
+[0;32mI (113263) CLOCK: HR: 1, MIN: 13, SEC: 3[0m
+[0;32mI (114263) CLOCK: HR: 1, MIN: 13, SEC: 4[0m
+[0;32mI (115263) CLOCK: HR: 1, MIN: 13, SEC: 5[0m
+[0;32mI (116263) CLOCK: HR: 1, MIN: 13, SEC: 6[0m
+[0;32mI (117263) CLOCK: HR: 1, MIN: 13, SEC: 7[0m
+[0;32mI (118263) CLOCK: HR: 1, MIN: 13, SEC: 8[0m
+[0;32mI (119263) CLOCK: HR: 1, MIN: 13, SEC: 9[0m
+[0;32mI (120263) CLOCK: HR: 1, MIN: 13, SEC: 10[0m
+[0;32mI (121263) CLOCK: HR: 1, MIN: 13, SEC: 11[0m
+[0;32mI (122263) CLOCK: HR: 1, MIN: 13, SEC: 12[0m
+[0;32mI (123263) CLOCK: HR: 1, MIN: 13, SEC: 13[0m
+[0;32mI (124263) CLOCK: HR: 1, MIN: 13, SEC: 14[0m
+[0;32mI (125263) CLOCK: HR: 1, MIN: 13, SEC: 15[0m
+[0;32mI (126263) CLOCK: HR: 1, MIN: 13, SEC: 16[0m
+[0;32mI (127263) CLOCK: HR: 1, MIN: 13, SEC: 17[0m
+[0;32mI (128263) CLOCK: HR: 1, MIN: 13, SEC: 18[0m
+[0;32mI (129263) CLOCK: HR: 1, MIN: 13, SEC: 19[0m
+Button pressed 4 times.
+[0;32mI (130263) CLOCK: HR: 1, MIN: 13, SEC: 20[0m
+[0;32mI (131263) CLOCK: HR: 1, MIN: 13, SEC: 21[0m
+[0;32mI (132263) CLOCK: HR: 1, MIN: 13, SEC: 22[0m
+Button pressed 4 times.
+[0;32mI (133263) CLOCK: HR: 1, MIN: 13, SEC: 23[0m
+[0;32mI (134263) CLOCK: HR: 1, MIN: 13, SEC: 24[0m
+[0;32mI (135263) CLOCK: HR: 1, MIN: 13, SEC: 25[0m
+[0;32mI (136263) CLOCK: HR: 1, MIN: 13, SEC: 26[0m
+[0;32mI (137263) CLOCK: HR: 1, MIN: 13, SEC: 27[0m
+[0;32mI (138263) CLOCK: HR: 1, MIN: 13, SEC: 28[0m
+[0;32mI (139263) CLOCK: HR: 1, MIN: 13, SEC: 29[0m
+[0;32mI (140263) CLOCK: HR: 1, MIN: 13, SEC: 30[0m
+[0;32mI (141263) CLOCK: HR: 1, MIN: 13, SEC: 31[0m
+[0;32mI (142263) CLOCK: HR: 1, MIN: 13, SEC: 32[0m
+[0;32mI (143263) CLOCK: HR: 1, MIN: 13, SEC: 33[0m
+[0;32mI (144263) CLOCK: HR: 1, MIN: 13, SEC: 34[0m
+Button pressed 4 times.
+[0;32mI (145263) CLOCK: HR: 1, MIN: 13, SEC: 35[0m
+Button pressed 4 times.
+[0;32mI (146263) CLOCK: HR: 1, MIN: 13, SEC: 36[0m
+[0;32mI (147263) CLOCK: HR: 1, MIN: 13, SEC: 37[0m
+[0;32mI (148263) CLOCK: HR: 1, MIN: 13, SEC: 38[0m
+[0;32mI (149263) CLOCK: HR: 1, MIN: 13, SEC: 39[0m
+[0;32mI (150263) CLOCK: HR: 1, MIN: 13, SEC: 40[0m
+[0;32mI (151263) CLOCK: HR: 1, MIN: 13, SEC: 41[0m
+[0;32mI (152263) CLOCK: HR: 1, MIN: 13, SEC: 42[0m
+Button pressed 5 times.
+[0;32mI (153263) CLOCK: HR: 1, MIN: 13, SEC: 43[0m
+Button pressed 0 times.
+[0;32mI (154263) CLOCK: HR: 1, MIN: 13, SEC: 44[0m
+[0;32mI (155263) CLOCK: HR: 1, MIN: 13, SEC: 45[0m
+Button pressed 1 times.
+[0;32mI (156263) CLOCK: HR: 1, MIN: 13, SEC: 46[0m
+[0;32mI (157263) CLOCK: HR: 1, MIN: 13, SEC: 47[0m
+Button pressed 1 times.
+[0;32mI (158263) CLOCK: HR: 2, MIN: 13, SEC: 48[0m
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (159263) CLOCK: HR: 4, MIN: 13, SEC: 49[0m
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (160263) CLOCK: HR: 6, MIN: 13, SEC: 50[0m
+Button pressed 1 times.
+[0;32mI (161263) CLOCK: HR: 7, MIN: 13, SEC: 51[0m
+Button pressed 1 times.
+[0;32mI (162263) CLOCK: HR: 8, MIN: 13, SEC: 52[0m
+Button pressed 1 times.
+[0;32mI (163263) CLOCK: HR: 9, MIN: 13, SEC: 53[0m
+[0;32mI (164263) CLOCK: HR: 9, MIN: 13, SEC: 54[0m
+[0;32mI (165263) CLOCK: HR: 9, MIN: 13, SEC: 55[0m
+[0;32mI (166263) CLOCK: HR: 9, MIN: 13, SEC: 56[0m
+[0;32mI (167263) CLOCK: HR: 9, MIN: 13, SEC: 57[0m
+[0;32mI (168263) CLOCK: HR: 9, MIN: 13, SEC: 58[0m
+[0;32mI (169263) CLOCK: HR: 9, MIN: 13, SEC: 59[0m
+[0;32mI (170263) CLOCK: HR: 9, MIN: 14, SEC: 0[0m
+[0;32mI (171263) CLOCK: HR: 9, MIN: 14, SEC: 1[0m
+[0;32mI (172263) CLOCK: HR: 9, MIN: 14, SEC: 2[0m
+Button pressed 2 times.
+[0;32mI (173263) CLOCK: HR: 9, MIN: 14, SEC: 3[0m
+[0;32mI (174263) CLOCK: HR: 9, MIN: 14, SEC: 4[0m
+[0;32mI (175263) CLOCK: HR: 9, MIN: 14, SEC: 5[0m
+Button pressed 3 times.
+[0;32mI (176263) CLOCK: HR: 9, MIN: 14, SEC: 6[0m
+Button pressed 4 times.
+Button pressed 5 times.
+[0;32mI (177263) CLOCK: HR: 9, MIN: 14, SEC: 7[0m
+Button pressed 0 times.
+Button pressed 1 times.
+[0;32mI (178263) CLOCK: HR: 9, MIN: 14, SEC: 8[0m
+Button pressed 1 times.
+[0;32mI (179263) CLOCK: HR: 10, MIN: 14, SEC: 9[0m
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (180263) CLOCK: HR: 12, MIN: 14, SEC: 10[0m
+[0;32mI (181263) CLOCK: HR: 12, MIN: 14, SEC: 11[0m
+[0;32mI (182263) CLOCK: HR: 12, MIN: 14, SEC: 12[0m
+[0;32mI (183263) CLOCK: HR: 12, MIN: 14, SEC: 13[0m
+Button pressed 1 times.
+[0;32mI (184263) CLOCK: HR: 13, MIN: 14, SEC: 14[0m
+[0;32mI (185263) CLOCK: HR: 13, MIN: 14, SEC: 15[0m
+[0;32mI (186263) CLOCK: HR: 13, MIN: 14, SEC: 16[0m
+[0;32mI (187263) CLOCK: HR: 13, MIN: 14, SEC: 17[0m
+[0;32mI (188263) CLOCK: HR: 13, MIN: 14, SEC: 18[0m
+[0;32mI (189263) CLOCK: HR: 13, MIN: 14, SEC: 19[0m
+[0;32mI (190263) CLOCK: HR: 13, MIN: 14, SEC: 20[0m
+[0;32mI (191263) CLOCK: HR: 13, MIN: 14, SEC: 21[0m
+[0;32mI (192263) CLOCK: HR: 13, MIN: 14, SEC: 22[0m
+[0;32mI (193263) CLOCK: HR: 13, MIN: 14, SEC: 23[0m
+[0;32mI (194263) CLOCK: HR: 13, MIN: 14, SEC: 24[0m
+[0;32mI (195263) CLOCK: HR: 13, MIN: 14, SEC: 25[0m
+[0;32mI (196263) CLOCK: HR: 13, MIN: 14, SEC: 26[0m
+Button pressed 2 times.
+Button pressed 3 times.
+[0;32mI (197263) CLOCK: HR: 13, MIN: 14, SEC: 27[0m
+Button pressed 4 times.
+[0;32mI (198263) CLOCK: HR: 13, MIN: 14, SEC: 28[0m
+[0;32mI (199263) CLOCK: HR: 13, MIN: 14, SEC: 29[0m
+[0;32mI (200263) CLOCK: HR: 13, MIN: 14, SEC: 30[0m
+[0;32mI (201263) CLOCK: HR: 13, MIN: 14, SEC: 31[0m
+Button pressed 4 times.
+[0;32mI (202263) CLOCK: HR: 13, MIN: 14, SEC: 32[0m
+[0;32mI (203263) CLOCK: HR: 13, MIN: 14, SEC: 33[0m
+[0;32mI (204263) CLOCK: HR: 13, MIN: 14, SEC: 34[0m
+[0;32mI (205263) CLOCK: HR: 13, MIN: 14, SEC: 35[0m
+[0;32mI (206263) CLOCK: HR: 13, MIN: 14, SEC: 36[0m
+[0;32mI (207263) CLOCK: HR: 13, MIN: 14, SEC: 37[0m
+[0;32mI (208263) CLOCK: HR: 13, MIN: 14, SEC: 38[0m
+[0;32mI (209263) CLOCK: HR: 13, MIN: 14, SEC: 39[0m
+[0;32mI (210263) CLOCK: HR: 13, MIN: 14, SEC: 40[0m
+[0;32mI (211263) CLOCK: HR: 13, MIN: 14, SEC: 41[0m
+[0;32mI (212263) CLOCK: HR: 13, MIN: 14, SEC: 42[0m
+[0;32mI (213263) CLOCK: HR: 13, MIN: 14, SEC: 43[0m
+[0;32mI (214263) CLOCK: HR: 13, MIN: 14, SEC: 44[0m
+[0;32mI (215263) CLOCK: HR: 13, MIN: 14, SEC: 45[0m
+[0;32mI (216263) CLOCK: HR: 13, MIN: 14, SEC: 46[0m
+[0;32mI (217263) CLOCK: HR: 13, MIN: 14, SEC: 47[0m
+[0;32mI (218263) CLOCK: HR: 13, MIN: 14, SEC: 48[0m
+[0;32mI (219263) CLOCK: HR: 13, MIN: 14, SEC: 49[0m
+[0;32mI (220263) CLOCK: HR: 13, MIN: 14, SEC: 50[0m
+[0;32mI (221263) CLOCK: HR: 13, MIN: 14, SEC: 51[0m
+[0;32mI (222263) CLOCK: HR: 13, MIN: 14, SEC: 52[0m
+[0;32mI (223263) CLOCK: HR: 13, MIN: 14, SEC: 53[0m
+[0;32mI (224263) CLOCK: HR: 13, MIN: 14, SEC: 54[0m
+[0;32mI (225263) CLOCK: HR: 13, MIN: 14, SEC: 55[0m
+[0;32mI (226263) CLOCK: HR: 13, MIN: 14, SEC: 56[0m
+[0;32mI (227263) CLOCK: HR: 13, MIN: 14, SEC: 57[0m
+[0;32mI (228263) CLOCK: HR: 13, MIN: 14, SEC: 58[0m
+[0;32mI (229263) CLOCK: HR: 13, MIN: 14, SEC: 59[0m
+[0;32mI (230263) CLOCK: HR: 13, MIN: 15, SEC: 0[0m
+[0;32mI (231263) CLOCK: HR: 13, MIN: 15, SEC: 1[0m
+[0;32mI (232263) CLOCK: HR: 13, MIN: 15, SEC: 2[0m
+[0;32mI (233263) CLOCK: HR: 13, MIN: 15, SEC: 3[0m
+[0;32mI (234263) CLOCK: HR: 13, MIN: 15, SEC: 4[0m
+[0;32mI (235263) CLOCK: HR: 13, MIN: 15, SEC: 5[0m
+[0;32mI (236263) CLOCK: HR: 13, MIN: 15, SEC: 6[0m
+[0;32mI (237263) CLOCK: HR: 13, MIN: 15, SEC: 7[0m
+[0;32mI (238263) CLOCK: HR: 13, MIN: 15, SEC: 8[0m
+[0;32mI (239263) CLOCK: HR: 13, MIN: 15, SEC: 9[0m
+[0;32mI (240263) CLOCK: HR: 13, MIN: 15, SEC: 10[0m
+[0;32mI (241263) CLOCK: HR: 13, MIN: 15, SEC: 11[0m
+[0;32mI (242263) CLOCK: HR: 13, MIN: 15, SEC: 12[0m
+[0;32mI (243263) CLOCK: HR: 13, MIN: 15, SEC: 13[0m
+[0;32mI (244263) CLOCK: HR: 13, MIN: 15, SEC: 14[0m
+[0;32mI (245263) CLOCK: HR: 13, MIN: 15, SEC: 15[0m
+[0;32mI (246263) CLOCK: HR: 13, MIN: 15, SEC: 16[0m
+[0;32mI (247263) CLOCK: HR: 13, MIN: 15, SEC: 17[0m
+[0;32mI (248263) CLOCK: HR: 13, MIN: 15, SEC: 18[0m
+[0;32mI (249263) CLOCK: HR: 13, MIN: 15, SEC: 19[0m
+[0;32mI (250263) CLOCK: HR: 13, MIN: 15, SEC: 20[0m
+[0;32mI (251263) CLOCK: HR: 13, MIN: 15, SEC: 21[0m
+[0;32mI (252263) CLOCK: HR: 13, MIN: 15, SEC: 22[0m
+[0;32mI (253263) CLOCK: HR: 13, MIN: 15, SEC: 23[0m
+[0;32mI (254263) CLOCK: HR: 13, MIN: 15, SEC: 24[0m
+[0;32mI (255263) CLOCK: HR: 13, MIN: 15, SEC: 25[0m
+[0;32mI (256263) CLOCK: HR: 13, MIN: 15, SEC: 26[0m
+[0;32mI (257263) CLOCK: HR: 13, MIN: 15, SEC: 27[0m
+[0;32mI (258263) CLOCK: HR: 13, MIN: 15, SEC: 28[0m
+Button pressed 5 times.
+[0;32mI (259263) CLOCK: HR: 13, MIN: 15, SEC: 29[0m
+Button pressed 0 times.
+[0;32mI (260263) CLOCK: HR: 13, MIN: 15, SEC: 30[0m
+Button pressed 1 times.
+Button pressed 2 times.
+Button pressed 3 times.
+[0;32mI (261263) CLOCK: HR: 13, MIN: 15, SEC: 31[0m
+Button pressed 4 times.
+Button pressed 5 times.
+[0;32mI (262263) CLOCK: HR: 13, MIN: 15, SEC: 32[0m
+[0;32mI (263263) CLOCK: HR: 13, MIN: 15, SEC: 33[0m
+Button pressed 5 times.
+[0;32mI (264263) CLOCK: HR: 13, MIN: 15, SEC: 34[0m
+[0;32mI (265263) CLOCK: HR: 13, MIN: 15, SEC: 35[0m
+[0;32mI (266263) CLOCK: HR: 13, MIN: 15, SEC: 36[0m
+[0;32mI (267263) CLOCK: HR: 13, MIN: 15, SEC: 37[0m
+[0;32mI (268263) CLOCK: HR: 13, MIN: 15, SEC: 38[0m
+[0;32mI (269263) CLOCK: HR: 13, MIN: 15, SEC: 39[0m
+[0;32mI (270263) CLOCK: HR: 13, MIN: 15, SEC: 40[0m
+[0;32mI (271263) CLOCK: HR: 13, MIN: 15, SEC: 41[0m
+[0;32mI (272263) CLOCK: HR: 13, MIN: 15, SEC: 42[0m
+[0;32mI (273263) CLOCK: HR: 13, MIN: 15, SEC: 43[0m
+[0;32mI (274263) CLOCK: HR: 13, MIN: 15, SEC: 44[0m
+[0;32mI (275263) CLOCK: HR: 13, MIN: 15, SEC: 45[0m
+[0;32mI (276263) CLOCK: HR: 13, MIN: 15, SEC: 46[0m
+[0;32mI (277263) CLOCK: HR: 13, MIN: 15, SEC: 47[0m
+Button pressed 0 times.
+Button pressed 1 times.
+[0;32mI (278263) CLOCK: HR: 13, MIN: 15, SEC: 48[0m
+Button pressed 1 times.
+[0;32mI (279263) CLOCK: HR: 13, MIN: 15, SEC: 49[0m
+[0;32mI (280263) CLOCK: HR: 13, MIN: 15, SEC: 50[0m
+[0;32mI (281263) CLOCK: HR: 13, MIN: 15, SEC: 51[0m
+Button pressed 2 times.
+Button pressed 2 times.
+[0;32mI (282263) CLOCK: HR: 13, MIN: 15, SEC: 52[0m
+Button pressed 2 times.
+[0;32mI (283263) CLOCK: HR: 13, MIN: 15, SEC: 53[0m
+Button pressed 2 times.
+[0;32mI (284263) CLOCK: HR: 13, MIN: 15, SEC: 54[0m
+Button pressed 2 times.
+Button pressed 2 times.
+[0;32mI (285263) CLOCK: HR: 13, MIN: 15, SEC: 55[0m
+Button pressed 2 times.
+[0;32mI (286263) CLOCK: HR: 13, MIN: 15, SEC: 56[0m
+[0;32mI (287263) CLOCK: HR: 13, MIN: 15, SEC: 57[0m
+[0;32mI (288263) CLOCK: HR: 13, MIN: 15, SEC: 58[0m
+[0;32mI (289263) CLOCK: HR: 13, MIN: 15, SEC: 59[0m
+[0;32mI (290263) CLOCK: HR: 13, MIN: 16, SEC: 0[0m
+Button pressed 2 times.
+[0;32mI (291263) CLOCK: HR: 13, MIN: 16, SEC: 1[0m
+[0;32mI (292263) CLOCK: HR: 13, MIN: 16, SEC: 2[0m
+[0;32mI (293263) CLOCK: HR: 13, MIN: 16, SEC: 3[0m
+Button pressed 2 times.
+[0;32mI (294263) CLOCK: HR: 13, MIN: 16, SEC: 4[0m
+[0;32mI (295263) CLOCK: HR: 13, MIN: 16, SEC: 5[0m
+[0;32mI (296263) CLOCK: HR: 13, MIN: 16, SEC: 6[0m
+[0;32mI (297263) CLOCK: HR: 13, MIN: 16, SEC: 7[0m
+[0;32mI (298263) CLOCK: HR: 13, MIN: 16, SEC: 8[0m
+[0;32mI (299263) CLOCK: HR: 13, MIN: 16, SEC: 9[0m
+[0;32mI (300263) CLOCK: HR: 13, MIN: 16, SEC: 10[0m
+[0;32mI (301263) CLOCK: HR: 13, MIN: 16, SEC: 11[0m
+[0;32mI (302263) CLOCK: HR: 13, MIN: 16, SEC: 12[0m
+[0;32mI (303263) CLOCK: HR: 13, MIN: 16, SEC: 13[0m
+[0;32mI (304263) CLOCK: HR: 13, MIN: 16, SEC: 14[0m
+[0;32mI (305263) CLOCK: HR: 13, MIN: 16, SEC: 15[0m
+[0;32mI (306263) CLOCK: HR: 13, MIN: 16, SEC: 16[0m
+[0;32mI (307263) CLOCK: HR: 13, MIN: 16, SEC: 17[0m
+[0;32mI (308263) CLOCK: HR: 13, MIN: 16, SEC: 18[0m
+[0;32mI (309263) CLOCK: HR: 13, MIN: 16, SEC: 19[0m
+[0;32mI (310263) CLOCK: HR: 13, MIN: 16, SEC: 20[0m
+[0;32mI (311263) CLOCK: HR: 13, MIN: 16, SEC: 21[0m
+[0;32mI (312263) CLOCK: HR: 13, MIN: 16, SEC: 22[0m
+[0;32mI (313263) CLOCK: HR: 13, MIN: 16, SEC: 23[0m
+[0;32mI (314263) CLOCK: HR: 13, MIN: 16, SEC: 24[0m
+[0;32mI (315263) CLOCK: HR: 13, MIN: 16, SEC: 25[0m
+[0;32mI (316263) CLOCK: HR: 13, MIN: 16, SEC: 26[0m
+[0;32mI (317263) CLOCK: HR: 13, MIN: 16, SEC: 27[0m
+[0;32mI (318263) CLOCK: HR: 13, MIN: 16, SEC: 28[0m
+[0;32mI (319263) CLOCK: HR: 13, MIN: 16, SEC: 29[0m
+[0;32mI (320263) CLOCK: HR: 13, MIN: 16, SEC: 30[0m
+[0;32mI (321263) CLOCK: HR: 13, MIN: 16, SEC: 31[0m
+[0;32mI (322263) CLOCK: HR: 13, MIN: 16, SEC: 32[0m
+[0;32mI (323263) CLOCK: HR: 13, MIN: 16, SEC: 33[0m
+[0;32mI (324263) CLOCK: HR: 13, MIN: 16, SEC: 34[0m
+[0;32mI (325263) CLOCK: HR: 13, MIN: 16, SEC: 35[0m
+[0;32mI (326263) CLOCK: HR: 13, MIN: 16, SEC: 36[0m
+[0;32mI (327263) CLOCK: HR: 13, MIN: 16, SEC: 37[0m
+[0;32mI (328263) CLOCK: HR: 13, MIN: 16, SEC: 38[0m
+[0;32mI (329263) CLOCK: HR: 13, MIN: 16, SEC: 39[0m
+[0;32mI (330263) CLOCK: HR: 13, MIN: 16, SEC: 40[0m
+[0;32mI (331263) CLOCK: HR: 13, MIN: 16, SEC: 41[0m
+[0;32mI (332263) CLOCK: HR: 13, MIN: 16, SEC: 42[0m
+[0;32mI (333263) CLOCK: HR: 13, MIN: 16, SEC: 43[0m
+[0;32mI (334263) CLOCK: HR: 13, MIN: 16, SEC: 44[0m
+[0;32mI (335263) CLOCK: HR: 13, MIN: 16, SEC: 45[0m
+[0;32mI (336263) CLOCK: HR: 13, MIN: 16, SEC: 46[0m
+[0;32mI (337263) CLOCK: HR: 13, MIN: 16, SEC: 47[0m
+Button pressed 3 times.
+Button pressed 4 times.
+Button pressed 5 times.
+[0;32mI (338263) CLOCK: HR: 13, MIN: 16, SEC: 48[0m
+Button pressed 0 times.
+[0;32mI (339263) CLOCK: HR: 13, MIN: 16, SEC: 49[0m
+[0;32mI (340263) CLOCK: HR: 13, MIN: 16, SEC: 50[0m
+Button pressed 1 times.
+[0;32mI (341263) CLOCK: HR: 13, MIN: 16, SEC: 51[0m
+Button pressed 1 times.
+[0;32mI (342263) CLOCK: HR: 13, MIN: 16, SEC: 52[0m
+Button pressed 1 times.
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (343263) CLOCK: HR: 13, MIN: 16, SEC: 53[0m
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (344263) CLOCK: HR: 13, MIN: 16, SEC: 54[0m
+Button pressed 1 times.
+[0;32mI (345263) CLOCK: HR: 13, MIN: 16, SEC: 55[0m
+Button pressed 1 times.
+Button pressed 1 times.
+Button pressed 1 times.
+[0;32mI (346263) CLOCK: HR: 13, MIN: 16, SEC: 56[0m
+[0;32mI (347263) CLOCK: HR: 13, MIN: 16, SEC: 57[0m
+[0;32mI (348263) CLOCK: HR: 13, MIN: 16, SEC: 58[0m
+Button pressed 1 times.
+[0;32mI (349263) CLOCK: HR: 13, MIN: 16, SEC: 59[0m
+Button pressed 1 times.
+[0;32mI (350263) CLOCK: HR: 13, MIN: 17, SEC: 0[0m
+[0;32mI (351263) CLOCK: HR: 13, MIN: 17, SEC: 1[0m
+[0;32mI (352263) CLOCK: HR: 13, MIN: 17, SEC: 2[0m
+[0;32mI (353263) CLOCK: HR: 13, MIN: 17, SEC: 3[0m
+[0;32mI (354263) CLOCK: HR: 13, MIN: 17, SEC: 4[0m
+[0;32mI (355263) CLOCK: HR: 13, MIN: 17, SEC: 5[0m
+[0;32mI (356263) CLOCK: HR: 13, MIN: 17, SEC: 6[0m
+[0;32mI (357263) CLOCK: HR: 13, MIN: 17, SEC: 7[0m
+Button pressed 2 times.
+[0;32mI (358263) CLOCK: HR: 13, MIN: 17, SEC: 8[0m
+[0;32mI (359263) CLOCK: HR: 13, MIN: 17, SEC: 9[0m
+Button pressed 3 times.
+Button pressed 4 times.
+[0;32mI (360263) CLOCK: HR: 13, MIN: 17, SEC: 10[0m
+Button pressed 5 times.
+Button pressed 0 times.
+[0;32mI (361263) CLOCK: HR: 13, MIN: 17, SEC: 11[0m
+Button pressed 1 times.
+Button pressed 2 times.
+[0;32mI (362263) CLOCK: HR: 13, MIN: 17, SEC: 12[0m
+[0;32mI (363263) CLOCK: HR: 13, MIN: 17, SEC: 13[0m
+[0;32mI (364263) CLOCK: HR: 13, MIN: 17, SEC: 14[0m
+[0;32mI (365263) CLOCK: HR: 13, MIN: 17, SEC: 15[0m
+Button pressed 2 times.
+[0;32mI (366263) CLOCK: HR: 13, MIN: 17, SEC: 16[0m
+[0;32mI (367263) CLOCK: HR: 13, MIN: 17, SEC: 17[0m
+[0;32mI (368263) CLOCK: HR: 13, MIN: 17, SEC: 18[0m
+[0;32mI (369263) CLOCK: HR: 13, MIN: 17, SEC: 19[0m
+[0;32mI (370263) CLOCK: HR: 13, MIN: 17, SEC: 20[0m

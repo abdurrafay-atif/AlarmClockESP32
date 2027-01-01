@@ -2,9 +2,10 @@
 #include "alarm.h"
 #include "esp_log.h"
 
-static volatile uint64_t last_isr_time = 0;    // used to keep track of last interrupt
+static volatile uint32_t counter = 0;
+static volatile uint64_t last_isr_time = 0;
 static QueueHandle_t button_queue;             // used to track buttons and allow usage of them one at a time
-static button_function_t function;
+static button_function_t function = NOTHING;
 
 // the switch button simply changes the button functionality to the next one on the list
 static void IRAM_ATTR switch_button_isr(void *arg)
@@ -12,9 +13,11 @@ static void IRAM_ATTR switch_button_isr(void *arg)
     uint64_t now = esp_timer_get_time();          // gets current time
     if(now - last_isr_time > DEBOUNCE_DELAY_US)   // checks if surpasses delay
     {
+        counter = (counter + 1) % NUM_FUNCTIONS;
+        uint32_t cnt = counter;
         function = (function + 1) % NUM_FUNCTIONS;
         BaseType_t higher_priority_task_woken = pdFALSE;                    // not sure what is this
-        xQueueSendFromISR(button_queue, NULL, &higher_priority_task_woken); // sends value (none for this)
+        xQueueSendFromISR(button_queue, &cnt, &higher_priority_task_woken); // sends value (none for this)
         last_isr_time = now;    
         if(higher_priority_task_woken) 
         {
@@ -29,9 +32,10 @@ static void IRAM_ATTR function_button_isr(void *arg)
     uint64_t now = esp_timer_get_time();          // gets current time
     if(now - last_isr_time > DEBOUNCE_DELAY_US)   // checks if surpasses delay
     {
+        uint32_t cnt = counter;
         function_button_event();
         BaseType_t higher_priority_task_woken = pdFALSE;                    // not sure what is this
-        xQueueSendFromISR(button_queue, NULL, &higher_priority_task_woken); // sends value (none for this)
+        xQueueSendFromISR(button_queue, &cnt, &higher_priority_task_woken); // sends value (none for this)
         last_isr_time = now;    
         if(higher_priority_task_woken) 
         {
@@ -71,6 +75,11 @@ void set_all_interrupt_buttons()
     // setup queue
     button_queue = xQueueCreate(10, sizeof(uint32_t));
 
+    if(button_queue == NULL)
+    {
+        ESP_LOGE("ERROR", "QUEUE IS NULL");
+    }
+
     // call setting for each button
     set_interrupt_button(SWITCH_BUTTON);
     set_interrupt_button(FUNCTION_BUTTON);
@@ -85,6 +94,10 @@ void set_all_interrupt_buttons()
 
 void handle_buttons()
 { 
-    xQueueReceive(button_queue, NULL, portMAX_DELAY);
+    uint32_t button_counter;
+    if(xQueueReceive(button_queue, &button_counter, portMAX_DELAY)) 
+    {
+      printf("Button pressed %lu times.\n", button_counter);
+    }
 }
 

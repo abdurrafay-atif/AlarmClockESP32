@@ -49,7 +49,7 @@ void update_min(alarm_t *alarm)
 {
     if(alarm->display_alarm)
     {
-        alarm->alarm.min = (alarm->alarm.min + 1) % MIN_MAX + 1;
+        alarm->alarm.min = (alarm->alarm.min + 1) % MIN_MAX;
     }
     else
     {
