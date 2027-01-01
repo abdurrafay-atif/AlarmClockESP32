@@ -1,5 +1,6 @@
 #include "buttons.h"
 #include "alarm.h"
+#include "esp_log.h"
 
 static volatile uint64_t last_isr_time = 0;    // used to keep track of last interrupt
 static QueueHandle_t button_queue;             // used to track buttons and allow usage of them one at a time

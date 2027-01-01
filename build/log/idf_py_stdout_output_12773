@@ -1,0 +1,201 @@
+Command: /Users/abdurrafayatif/.espressif/tools/python/v6.1.1/venv/bin/python /Users/abdurrafayatif/.espressif/v6.1.1/esp-idf/tools/idf_monitor.py -p /dev/cu.usbserial-0001 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /Users/abdurrafayatif/Downloads/Embedded/ESP32/AlarmClockESP32/build/AlarmClockESP32.elf /Users/abdurrafayatif/Downloads/Embedded/ESP32/AlarmClockESP32/build/bootloader/bootloader.elf -m '/Users/abdurrafayatif/.espressif/tools/python/v6.1.1/venv/bin/python' '/Users/abdurrafayatif/.espressif/v6.1.1/esp-idf/tools/idf.py'
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+d from app_main()
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6100
+load:0x40078000,len:15776
+ho 0 tail 12 room 4
+load:0x40080400,len:3944
+entry 0x4008063c
+[0;32mI (29) boot: ESP-IDF v6.1.1 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Jan  1 2027 09:05:19[0m
+[0;32mI (30) boot: chip revision: v3.1[0m
+[0;32mI (30) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (34) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Partition Table:[0m
+[0;32mI (44) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (50) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (57) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (63) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (70) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0ac34h ( 44084) map[0m
+[0;32mI (93) esp_image: segment 1: paddr=0001ac5c vaddr=3ffb0000 size=02d60h ( 11616) load[0m
+[0;32mI (98) esp_image: segment 2: paddr=0001d9c4 vaddr=40080000 size=02654h (  9812) load[0m
+[0;32mI (102) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=10f40h ( 69440) map[0m
+[0;32mI (129) esp_image: segment 4: paddr=00030f68 vaddr=40082654 size=0b3b8h ( 46008) load[0m
+[0;32mI (148) esp_image: segment 5: paddr=0003c328 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (155) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (162) cpu_start: Multicore app[0m
+[0;32mI (170) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (170) cpu_start: Pro cpu start user code[0m
+[0;32mI (170) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (172) app_init: Application information:[0m
+[0;32mI (176) app_init: Project name:     AlarmClockESP32[0m
+[0;32mI (180) app_init: App version:      2f1761b-dirty[0m
+[0;32mI (185) app_init: Compile time:     Jan  1 2027 09:10:18[0m
+[0;32mI (190) app_init: ELF file SHA256:  e82ad62ba...[0m
+[0;32mI (194) app_init: ESP-IDF:          v6.1.1[0m
+[0;32mI (198) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (202) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (206) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (210) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (216) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (221) heap_init: At 3FFB3840 len 0002C7C0 (177 KiB): DRAM[0m
+[0;32mI (226) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (232) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (237) heap_init: At 4008DA0C len 000125F4 (73 KiB): IRAM[0m
+[0;32mI (244) spi_flash: detected chip: generic[0m
+[0;32mI (246) spi_flash: flash io: dio[0m
+[0;33mW (249) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (263) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) UPDATE: HR: 0, MIN: 0, SEC: 1[0m
+[0;32mI (263) main_task: Returned from app_main()[0m
+[0;32mI (1263) UPDATE: HR: 0, MIN: 0, SEC: 2[0m
+[0;32mI (2263) UPDATE: HR: 0, MIN: 0, SEC: 3[0m
+[0;32mI (3263) UPDATE: HR: 0, MIN: 0, SEC: 4[0m
+[0;32mI (4263) UPDATE: HR: 0, MIN: 0, SEC: 5[0m
+[0;32mI (5263) UPDATE: HR: 0, MIN: 0, SEC: 6[0m
+[0;32mI (6263) UPDATE: HR: 0, MIN: 0, SEC: 7[0m
+[0;32mI (7263) UPDATE: HR: 0, MIN: 0, SEC: 8[0m
+[0;32mI (8263) UPDATE: HR: 0, MIN: 0, SEC: 9[0m
+[0;32mI (9263) UPDATE: HR: 0, MIN: 0, SEC: 10[0m
+[0;32mI (10263) UPDATE: HR: 0, MIN: 0, SEC: 11[0m
+[0;32mI (11263) UPDATE: HR: 0, MIN: 0, SEC: 12[0m
+[0;32mI (12263) UPDATE: HR: 0, MIN: 0, SEC: 13[0m
+[0;32mI (13263) UPDATE: HR: 0, MIN: 0, SEC: 14[0m
+[0;32mI (14263) UPDATE: HR: 0, MIN: 0, SEC: 15[0m
+[0;32mI (15263) UPDATE: HR: 0, MIN: 0, SEC: 16[0m
+[0;32mI (16263) UPDATE: HR: 0, MIN: 0, SEC: 17[0m
+[0;32mI (17263) UPDATE: HR: 0, MIN: 0, SEC: 18[0m
+[0;32mI (18263) UPDATE: HR: 0, MIN: 0, SEC: 19[0m
+[0;32mI (19263) UPDATE: HR: 0, MIN: 0, SEC: 20[0m
+[0;32mI (20263) UPDATE: HR: 0, MIN: 0, SEC: 21[0m
+[0;32mI (21263) UPDATE: HR: 0, MIN: 0, SEC: 22[0m
+[0;32mI (22263) UPDATE: HR: 0, MIN: 0, SEC: 23[0m
+[0;32mI (23263) UPDATE: HR: 0, MIN: 0, SEC: 24[0m
+[0;32mI (24263) UPDATE: HR: 0, MIN: 0, SEC: 25[0m
+[0;32mI (25263) UPDATE: HR: 0, MIN: 0, SEC: 26[0m
+[0;32mI (26263) UPDATE: HR: 0, MIN: 0, SEC: 27[0m
+[0;32mI (27263) UPDATE: HR: 0, MIN: 0, SEC: 28[0m
+[0;32mI (28263) UPDATE: HR: 0, MIN: 0, SEC: 29[0m
+[0;32mI (29263) UPDATE: HR: 0, MIN: 0, SEC: 30[0m
+[0;32mI (30263) UPDATE: HR: 0, MIN: 0, SEC: 31[0m
+[0;32mI (31263) UPDATE: HR: 0, MIN: 0, SEC: 32[0m
+[0;32mI (32263) UPDATE: HR: 0, MIN: 0, SEC: 33[0m
+[0;32mI (33263) UPDATE: HR: 0, MIN: 0, SEC: 34[0m
+[0;32mI (34263) UPDATE: HR: 0, MIN: 0, SEC: 35[0m
+[0;32mI (35263) UPDATE: HR: 0, MIN: 0, SEC: 36[0m
+[0;32mI (36263) UPDATE: HR: 0, MIN: 0, SEC: 37[0m
+[0;32mI (37263) UPDATE: HR: 0, MIN: 0, SEC: 38[0m
+[0;32mI (38263) UPDATE: HR: 0, MIN: 0, SEC: 39[0m
+[0;32mI (39263) UPDATE: HR: 0, MIN: 0, SEC: 40[0m
+[0;32mI (40263) UPDATE: HR: 0, MIN: 0, SEC: 41[0m
+[0;32mI (41263) UPDATE: HR: 0, MIN: 0, SEC: 42[0m
+[0;32mI (42263) UPDATE: HR: 0, MIN: 0, SEC: 43[0m
+[0;32mI (43263) UPDATE: HR: 0, MIN: 0, SEC: 44[0m
+[0;32mI (44263) UPDATE: HR: 0, MIN: 0, SEC: 45[0m
+[0;32mI (45263) UPDATE: HR: 0, MIN: 0, SEC: 46[0m
+[0;32mI (46263) UPDATE: HR: 0, MIN: 0, SEC: 47[0m
+[0;32mI (47263) UPDATE: HR: 0, MIN: 0, SEC: 48[0m
+[0;32mI (48263) UPDATE: HR: 0, MIN: 0, SEC: 49[0m
+[0;32mI (49263) UPDATE: HR: 0, MIN: 0, SEC: 50[0m
+[0;32mI (50263) UPDATE: HR: 0, MIN: 0, SEC: 51[0m
+[0;32mI (51263) UPDATE: HR: 0, MIN: 0, SEC: 52[0m
+[0;32mI (52263) UPDATE: HR: 0, MIN: 0, SEC: 53[0m
+[0;32mI (53263) UPDATE: HR: 0, MIN: 0, SEC: 54[0m
+[0;32mI (54263) UPDATE: HR: 0, MIN: 0, SEC: 55[0m
+[0;32mI (55263) UPDATE: HR: 0, MIN: 0, SEC: 56[0m
+[0;32mI (56263) UPDATE: HR: 0, MIN: 0, SEC: 57[0m
+[0;32mI (57263) UPDATE: HR: 0, MIN: 0, SEC: 58[0m
+[0;32mI (58263) UPDATE: HR: 0, MIN: 0, SEC: 59[0m
+[0;32mI (59263) UPDATE: HR: 0, MIN: 1, SEC: 0[0m
+[0;32mI (60263) UPDATE: HR: 0, MIN: 1, SEC: 1[0m
+[0;32mI (61263) UPDATE: HR: 0, MIN: 1, SEC: 2[0m
+[0;32mI (62263) UPDATE: HR: 0, MIN: 1, SEC: 3[0m
+[0;32mI (63263) UPDATE: HR: 0, MIN: 1, SEC: 4[0m
+[0;32mI (64263) UPDATE: HR: 0, MIN: 1, SEC: 5[0m
+[0;32mI (65263) UPDATE: HR: 0, MIN: 1, SEC: 6[0m
+[0;32mI (66263) UPDATE: HR: 0, MIN: 1, SEC: 7[0m
+[0;32mI (67263) UPDATE: HR: 0, MIN: 1, SEC: 8[0m
+[0;32mI (68263) UPDATE: HR: 0, MIN: 1, SEC: 9[0m
+[0;32mI (69263) UPDATE: HR: 0, MIN: 1, SEC: 10[0m
+[0;32mI (70263) UPDATE: HR: 0, MIN: 1, SEC: 11[0m
+[0;32mI (71263) UPDATE: HR: 0, MIN: 1, SEC: 12[0m
+[0;32mI (72263) UPDATE: HR: 0, MIN: 1, SEC: 13[0m
+[0;32mI (73263) UPDATE: HR: 0, MIN: 1, SEC: 14[0m

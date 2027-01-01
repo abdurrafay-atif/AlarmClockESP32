@@ -6,10 +6,10 @@
 
 #define STACK_SIZE        2048
 
-#define CLOCK_PRIORITY    20
-#define DISPLAY_PRIORITY  15
-#define BUTTON_PRIORITY   10
-#define BUZZER_PRIORITY   30
+#define CLOCK_PRIORITY    20    // clock accuracy is the most important thing
+#define DISPLAY_PRIORITY  15    // display is next important
+#define BUTTON_PRIORITY   5    
+#define BUZZER_PRIORITY   10
 
 extern TaskHandle_t clock_task_handle;
 extern TaskHandle_t button_task_handle;

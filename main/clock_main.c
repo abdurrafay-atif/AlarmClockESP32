@@ -62,6 +62,10 @@ void app_main(void)
     update_display(alarm);
     display_leds();
     set_all_interrupt_buttons();
+    gpio_reset_pin(MERIDIEM_LED);
+    gpio_reset_pin(BUZZER_PIN);
+    gpio_set_direction(MERIDIEM_LED, GPIO_MODE_OUTPUT);
+    gpio_set_direction(BUZZER_PIN, GPIO_MODE_OUTPUT);
     // designate tasks
     xTaskCreate(clock_task, "Clock_Task", STACK_SIZE, NULL, CLOCK_PRIORITY, &clock_task_handle);
     xTaskCreate(button_task, "Button_Task", STACK_SIZE, NULL, BUTTON_PRIORITY, &button_task_handle);
