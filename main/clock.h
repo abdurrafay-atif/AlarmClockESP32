@@ -44,19 +44,15 @@ void alarm_init(alarm_t *alarm);
 // updating
 void update_sec_auto(time_clock_t *clock);    // ALWAYS RUNNING, only for clock
 void update_sec(alarm_t *alarm);              // manual
-void update_min(alarm_t *clock);              // manual
+void update_min(alarm_t *alarm);              // manual
 void update_hr(alarm_t *alarm);               // manual
-bool clock_alarm_match(alarm_t *alarm);       // for buzzer
+bool clock_alarm_match(alarm_t alarm);       // for buzzer
 
 // converting 24 hr to 12 hr & vice-versa
 uint8_t convert_24to12(uint8_t hr);
 bool in_pm(uint8_t hr);   // if >= 12
 
 // extract digits
-void convert_clock_to_digits(alarm_t *alarm, clock_digits_t *digits);
-
-
-
-
+void convert_clock_to_digits(alarm_t alarm, clock_digits_t *digits);
 
 #endif

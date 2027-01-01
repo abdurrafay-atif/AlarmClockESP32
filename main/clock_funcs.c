@@ -73,7 +73,7 @@ void update_hr(alarm_t *alarm)
 // returns true if alarm & clock have same time
 bool clock_alarm_match(alarm_t alarm)
 {
-    return alarm.clock.hr == alarmalarm.hr && alarm.clock.min == alarm.alarm.min;
+    return alarm.clock.hr == alarm.alarm.hr && alarm.clock.min == alarm.alarm.min;
 }
 
 // special case: 0 & 12, should be converted to 12

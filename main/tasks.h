@@ -14,6 +14,6 @@
 extern TaskHandle_t clock_task_handle;
 extern TaskHandle_t button_task_handle;
 extern TaskHandle_t display_task_handle;
-extern TaskHandle_t buzzer_task_handle = NULL;
+extern TaskHandle_t buzzer_task_handle;
 
 #endif

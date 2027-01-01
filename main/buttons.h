@@ -26,6 +26,8 @@ typedef enum
 }
 button_function_t;
 
+void function_button_event();
+
 void set_interrupt_button(uint8_t btn);
 void set_all_interrupt_buttons();
 void handle_buttons();

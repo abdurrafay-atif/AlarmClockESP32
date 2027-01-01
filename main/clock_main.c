@@ -1,6 +1,7 @@
 #include "buttons.h"
 #include "alarm.h"
 #include "max7219.h"
+#include "tasks.h"
 
 #define MERIDIEM_LED  18
 #define BUZZER_PIN    5
@@ -16,7 +17,7 @@ void clock_task(void *arg)
 {
     while(1)
     {
-        update_sec(&alarm.clock);
+        update_sec_auto(&alarm.clock);
         vTaskDelay(1000 / portTICK_PERIOD_MS);
     }
 }
@@ -34,10 +35,9 @@ void display_task(void *arg)
 {
     while(1)
     {
-        update_display(&alarm);
+        update_display(alarm);
         display_leds();
-        // do not use meridiem led if on alarm display
-        gpio_set_level(alarm.display_alarm ? 0 : in_pm(alarm.display_alarm ? alarm.clock.hr : alarm.alarm.hr));
+        gpio_set_level(MERIDIEM_LED, in_pm(alarm.display_alarm ? alarm.alarm.hr : alarm.clock.hr));
         vTaskDelay(1000 / portTICK_PERIOD_MS);
     }
 }

@@ -6,7 +6,7 @@ static QueueHandle_t button_queue;             // used to track buttons and allo
 static button_function_t function;
 
 // the switch button simply changes the button functionality to the next one on the list
-static void IRAM_ATTR switch_button_isr(void *arg);
+static void IRAM_ATTR switch_button_isr(void *arg)
 {
     uint64_t now = esp_timer_get_time();          // gets current time
     if(now - last_isr_time > DEBOUNCE_DELAY_US)   // checks if surpasses delay
@@ -23,7 +23,7 @@ static void IRAM_ATTR switch_button_isr(void *arg);
 }
 
 // this performs the function the button has been set on (via function_button_event())
-static void IRAM_ATTR function_button_isr(void *arg);
+static void IRAM_ATTR function_button_isr(void *arg)
 {
     uint64_t now = esp_timer_get_time();          // gets current time
     if(now - last_isr_time > DEBOUNCE_DELAY_US)   // checks if surpasses delay

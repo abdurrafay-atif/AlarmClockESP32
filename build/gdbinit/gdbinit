@@ -1,0 +1,2 @@
+source /Users/abdurrafayatif/Downloads/Embedded/ESP32/AlarmClockESP32/build/gdbinit/symbols
+source /Users/abdurrafayatif/Downloads/Embedded/ESP32/AlarmClockESP32/build/gdbinit/connect
